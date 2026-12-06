@@ -186,6 +186,19 @@ const components = [
     ],
   },
   {
+    title: "شريط الرحلات (ريلز)",
+    icon: "sicon-image",
+    name: "trail-reels",
+    props: { "min-height": "560px" },
+    fields: reelsFields({ kicker: ["من البر", "From the field"], title: ["لقطات من رحلات عملائنا", "Clips from our customers' trips"], text: ["المقاطع تعمل بلا صوت، اضغط على أي مقطع لتسمعه.", "Clips play muted. Tap one to hear it."],
+      items: [
+        ["https://videos.pexels.com/video-files/5993978/5993978-sd_506_960_25fps.mp4", "https://images.pexels.com/videos/5993978/pexels-photo-5993978.jpeg?auto=compress&cs=tinysrgb&w=600", ["نصب الخيمة", "Pitching the tent"], ["٧ دقائق فقط", "Just 7 minutes"], ["اطلب الخيمة", "Order the tent"], "#sizer"],
+        ["https://videos.pexels.com/video-files/5994910/5994910-sd_506_960_25fps.mp4", "https://images.pexels.com/videos/5994910/pexels-photo-5994910.jpeg?auto=compress&cs=tinysrgb&w=600", ["ليلة المخيم", "Camp night"], ["فانوس وقهوة", "Lantern and coffee"], ["جهّز عدتك", "Build your kit"], "#pack"],
+        ["https://videos.pexels.com/video-files/6316935/6316935-sd_360_640_25fps.mp4", "https://images.pexels.com/videos/6316935/pexels-photo-6316935.jpeg?auto=compress&cs=tinysrgb&w=600", ["صباح البر", "Desert morning"], ["طي الخيمة في الحقيبة", "Packing the tent away"], ["", ""], ""],
+        ["https://videos.pexels.com/video-files/6317334/6317334-sd_360_640_25fps.mp4", "https://images.pexels.com/videos/6317334/pexels-photo-6317334.jpeg?auto=compress&cs=tinysrgb&w=600", ["رحلة الجبل", "Mountain trip"], ["كيس النوم الشتوي", "The winter bag"], ["اختر الكيس", "Pick the bag"], "#rating"],
+      ] }),
+  },
+  {
     title: "أسئلة البراري",
     icon: "sicon-help",
     name: "camp-faq",
@@ -254,6 +267,13 @@ const components = [
     }),
   },
   {
+    title: "قسيمة البراري (نافذة الخصم)",
+    icon: "sicon-star",
+    name: "trail-offer",
+    props: { "min-height": "320px" },
+    fields: offerFields({ kicker: ["قسيمة الموسم", "Season coupon"], title: ["خصم على عدة الرحلة الأولى", "Off your first trip kit"], text: ["قص القسيمة واستخدم الكود عند الدفع على أي خيمة أو كيس نوم.", "Clip the coupon and use the code on any tent or sleeping bag."], percent: ["١٠٪", "10%"], code: "BARARI10", note: ["ينتهي مع نهاية الموسم الشتوي.", "Ends with the winter season."], button: ["تسوّق العدة", "Shop the gear"], image: "" }),
+  },
+  {
     title: "فوتر البراري",
     icon: "sicon-store",
     name: "trail-footer",
@@ -270,26 +290,6 @@ const components = [
       waMessage: ["مرحباً، عندي سؤال عن العدة", "Hello, I have a question about gear"],
       waBg: "#4b5d3a", waInk: "#ffffff", topBg: "#d9772b", topInk: "#ffffff",
     }),
-  },
-  {
-    title: "شريط الرحلات (ريلز)",
-    icon: "sicon-image",
-    name: "trail-reels",
-    props: { "min-height": "560px" },
-    fields: reelsFields({ kicker: ["من البر", "From the field"], title: ["لقطات من رحلات عملائنا", "Clips from our customers' trips"], text: ["المقاطع تعمل بلا صوت، اضغط على أي مقطع لتسمعه.", "Clips play muted. Tap one to hear it."],
-      items: [
-        ["https://videos.pexels.com/video-files/5993978/5993978-sd_506_960_25fps.mp4", "https://images.pexels.com/videos/5993978/pexels-photo-5993978.jpeg?auto=compress&cs=tinysrgb&w=600", ["نصب الخيمة", "Pitching the tent"], ["٧ دقائق فقط", "Just 7 minutes"], ["اطلب الخيمة", "Order the tent"], "#sizer"],
-        ["https://videos.pexels.com/video-files/5994910/5994910-sd_506_960_25fps.mp4", "https://images.pexels.com/videos/5994910/pexels-photo-5994910.jpeg?auto=compress&cs=tinysrgb&w=600", ["ليلة المخيم", "Camp night"], ["فانوس وقهوة", "Lantern and coffee"], ["جهّز عدتك", "Build your kit"], "#pack"],
-        ["https://videos.pexels.com/video-files/6316935/6316935-sd_360_640_25fps.mp4", "https://images.pexels.com/videos/6316935/pexels-photo-6316935.jpeg?auto=compress&cs=tinysrgb&w=600", ["صباح البر", "Desert morning"], ["طي الخيمة في الحقيبة", "Packing the tent away"], ["", ""], ""],
-        ["https://videos.pexels.com/video-files/6317334/6317334-sd_360_640_25fps.mp4", "https://images.pexels.com/videos/6317334/pexels-photo-6317334.jpeg?auto=compress&cs=tinysrgb&w=600", ["رحلة الجبل", "Mountain trip"], ["كيس النوم الشتوي", "The winter bag"], ["اختر الكيس", "Pick the bag"], "#rating"],
-      ] }),
-  },
-  {
-    title: "قسيمة البراري (نافذة الخصم)",
-    icon: "sicon-star",
-    name: "trail-offer",
-    props: { "min-height": "320px" },
-    fields: offerFields({ kicker: ["قسيمة الموسم", "Season coupon"], title: ["خصم على عدة الرحلة الأولى", "Off your first trip kit"], text: ["قص القسيمة واستخدم الكود عند الدفع على أي خيمة أو كيس نوم.", "Clip the coupon and use the code on any tent or sleeping bag."], percent: ["١٠٪", "10%"], code: "BARARI10", note: ["ينتهي مع نهاية الموسم الشتوي.", "Ends with the winter season."], button: ["تسوّق العدة", "Shop the gear"], image: "" }),
   },
 ];
 
