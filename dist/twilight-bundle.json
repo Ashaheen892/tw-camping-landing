@@ -3682,16 +3682,18 @@
             "path": "templates.barari",
             "category_id": "",
             "primary_color": "#d9772b",
-            "thumbnail": "",
-            "is_default": true
+            "thumbnail": "templates-thumbs/6c47d5b5-2266-40fb-937a-29bf54735dcb.jpg",
+            "is_default": true,
+            "public_preview_url": "https://salla.design/preview/s/yl0flgucovap/barari"
         },
         {
             "id": "ca889e03-ba9f-45de-bc37-927b90f2e67e",
             "path": "templates.mukhayyam",
             "category_id": "",
             "primary_color": "#4b5d3a",
-            "thumbnail": "",
-            "is_default": false
+            "thumbnail": "templates-thumbs/ca889e03-ba9f-45de-bc37-927b90f2e67e.jpg",
+            "is_default": false,
+            "public_preview_url": "https://salla.design/preview/s/yl0flgucovap/mukhayyam"
         }
     ]
 }
