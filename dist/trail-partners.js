@@ -125,9 +125,6 @@ const LIGHT = "--ink:#1d2416; --ink-soft:#3d4632; --muted:#7a7c68; --line:#ddd5c
 html[data-lp-editing="0"] .cp-empty, html[data-lp-editing="0"] .cp-hint { display: none !important; }
 .cp-host { display: block; width: 100%; min-width: 0; container-type: inline-size; }
 body:has(.cp-host) { background: #f1ece1; }
-html.cp-mode-light { ${LIGHT} }
-html.cp-mode-dark { ${DARK} }
-html.cp-mode-dark body:has(.cp-host) { background: #15180f; }
 .component-card:has(> .cp-host:not(:empty)) { min-height: 0; }
 .cp-root {
   ${LIGHT}
@@ -136,13 +133,8 @@ html.cp-mode-dark body:has(.cp-host) { background: #15180f; }
   display: block; box-sizing: border-box; color: var(--ink); background: var(--cp-section-bg, var(--page)); font-family: var(--font-main, inherit); line-height: 1.75;
   -webkit-font-smoothing: antialiased;
 }
-html.cp-kit-font .cp-root { --display:'Jomhuria', serif; --sans:'Mada', system-ui, sans-serif; font-family: var(--sans); }
 .cp-root.cp-light { ${LIGHT} }
-.cp-root.cp-dark, html.cp-mode-dark .cp-root.cp-auto { ${DARK} }
-@media (prefers-color-scheme: dark) {
-  html:not(.cp-mode-light) body:has(.cp-host) { background: #15180f; }
-  html:not(.cp-mode-light) .cp-root.cp-auto { ${DARK} }
-}
+.cp-root.cp-dark { ${DARK} }
 .cp-root *, .cp-root *::before, .cp-root *::after { box-sizing: border-box; }
 .cp-root img { max-width: 100%; display: block; }
 .cp-root :where(a) { color: inherit; text-decoration: none; }

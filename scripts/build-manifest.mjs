@@ -1,4 +1,4 @@
-import { L, px, text, area, plain, color, image, url, collection, buyHint, headerFields, footerFields, statsFields, brandsFields, partnersFields, contactFields, reelsFields, offerFields, writeBundle } from "./kit.mjs";
+import { L, px, text, area, plain, color, image, url, collection, buyHint, statsFields, brandsFields, partnersFields, contactFields, reelsFields, offerFields, writeBundle } from "./kit.mjs";
 
 const IMG = {
   hero: px(2526025, 1600),
@@ -18,23 +18,6 @@ const IMG = {
 };
 
 const components = [
-  {
-    title: "رأس البراري",
-    icon: "sicon-store",
-    name: "trail-bar",
-    props: { "min-height": "112px" },
-    fields: headerFields({
-      thumbDesc: "المقاس المقترح 136×112 بكسل. تُقص على شكل مثلث خيمة. تظهر بحجم ٣٤×٢٨ بكسل.",
-      bars: [
-        ["عدة الرحلة كاملة بخصم يصل إلى ٢٠٪", "Full trip kits up to 20% off", "image", "", IMG.thumb, "right"],
-        ["شحن مجاني فوق ٣٠٠ ر.س", "Free shipping over SAR 300", "icon", "sicon-shipping-fast", "", "still"],
-        ["تجربة ٣٠ يوماً على الخيام", "30-day trial on tents", "icon", "sicon-star2", "", "right"],
-      ],
-      brand: ["براري", "Barari"], mark: ["عدة التخييم للبر والجبل والبحر", "camping gear for desert, mountain and sea"],
-      links: [[["العدة", "Checklist"], "#checklist"], [["الخيمة", "Tent"], "#sizer"], [["كيس النوم", "Sleeping bag"], "#rating"], [["الأماكن", "Spots"], "#spots"]],
-      fontDesc: "الافتراضي خط المتجر من سلة. فعّله فقط إذا أردت خط جمهورية للعناوين ومدى للنص.",
-    }),
-  },
   {
     title: "واجهة البراري",
     icon: "sicon-image",
@@ -273,30 +256,12 @@ const components = [
     props: { "min-height": "320px" },
     fields: offerFields({ kicker: ["قسيمة الموسم", "Season coupon"], title: ["خصم على عدة الرحلة الأولى", "Off your first trip kit"], text: ["قص القسيمة واستخدم الكود عند الدفع على أي خيمة أو كيس نوم.", "Clip the coupon and use the code on any tent or sleeping bag."], percent: ["١٠٪", "10%"], code: "BARARI10", note: ["ينتهي مع نهاية الموسم الشتوي.", "Ends with the winter season."], button: ["تسوّق العدة", "Shop the gear"], image: "" }),
   },
-  {
-    title: "فوتر البراري",
-    icon: "sicon-store",
-    name: "trail-footer",
-    props: { "min-height": "300px" },
-    fields: footerFields({
-      announce: ["شحن مجاني فوق ٣٠٠ ر.س — تجربة ٣٠ يوماً على الخيام", "Free shipping over SAR 300 — 30-day tent trial"],
-      brand: ["براري", "Barari"], mark: ["عدة التخييم للبر والجبل والبحر", "camping gear for desert, mountain and sea"],
-      about: ["متجر سعودي لعدة التخييم والرحلات، نختبر كل قطعة في البر قبل بيعها.", "A Saudi camping and outdoor store. We test every piece outdoors before selling it."],
-      payBg: "#f1ece1", payInk: "#1d2416", payAccent: "#d9772b",
-      col1Title: ["المتجر", "Shop"],
-      col1: [[["الخيام", "Tents"], "#sizer"], [["أكياس النوم", "Sleeping bags"], "#rating"], [["العدة الكاملة", "Full kit"], "#pack"]],
-      col2: [[["قائمة العدة", "Checklist"], "#checklist"], [["أماكن التخييم", "Spots"], "#spots"], [["الأسئلة", "Questions"], "#faq"]],
-      copyright: ["© ٢٠٢٦ براري. جميع الحقوق محفوظة.", "© 2026 Barari. All rights reserved."],
-      waMessage: ["مرحباً، عندي سؤال عن العدة", "Hello, I have a question about gear"],
-      waBg: "#4b5d3a", waInk: "#ffffff", topBg: "#d9772b", topInk: "#ffffff",
-    }),
-  },
 ];
 
-const tail = ["camp-stats", "outdoor-brands", "trail-partners", "ranger-call", "trail-offer", "trail-footer"];
+const tail = ["camp-stats", "outdoor-brands", "trail-partners", "ranger-call", "trail-offer"];
 const templates = [
-  { name: "barari", is_default: true, primary_color: "#d9772b", order: ["trail-bar", "trail-hero", "gear-checklist", "tent-sizer", "bag-rating", "pack-builder", "spot-list", "camper-log", "trail-reels", "camp-faq", ...tail] },
-  { name: "mukhayyam", is_default: false, primary_color: "#4b5d3a", order: ["trail-bar", "tent-sizer", "pack-builder", "camper-log", "bag-rating", "trail-reels", "camp-faq", ...tail] },
+  { name: "barari", is_default: true, primary_color: "#d9772b", order: ["trail-hero", "gear-checklist", "tent-sizer", "bag-rating", "pack-builder", "spot-list", "camper-log", "trail-reels", "camp-faq", ...tail] },
+  { name: "mukhayyam", is_default: false, primary_color: "#4b5d3a", order: ["trail-hero", "tent-sizer", "pack-builder", "camper-log", "bag-rating", "trail-reels", "camp-faq", ...tail] },
 ];
 
 writeBundle({
