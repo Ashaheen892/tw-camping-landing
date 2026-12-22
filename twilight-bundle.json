@@ -3680,20 +3680,20 @@
         {
             "id": "6c47d5b5-2266-40fb-937a-29bf54735dcb",
             "path": "templates.barari",
-            "category_id": "",
+            "category_id": 287586442,
             "primary_color": "#d9772b",
-            "thumbnail": "",
-            "is_default": true,
-            "public_preview_url": "https://salla.design/preview/s/yl0flgucovap/barari"
+            "thumbnail": null,
+            "public_preview_url": "https://salla.design/preview/s/yl0flgucovap/barari",
+            "is_default": true
         },
         {
             "id": "ca889e03-ba9f-45de-bc37-927b90f2e67e",
             "path": "templates.mukhayyam",
-            "category_id": "",
+            "category_id": null,
             "primary_color": "#4b5d3a",
-            "thumbnail": "",
-            "is_default": false,
-            "public_preview_url": "https://salla.design/preview/s/yl0flgucovap/mukhayyam"
+            "thumbnail": null,
+            "public_preview_url": "https://salla.design/preview/s/yl0flgucovap/mukhayyam",
+            "is_default": false
         }
     ]
 }
